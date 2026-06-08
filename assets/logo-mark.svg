@@ -1,0 +1,27 @@
+<svg width="120" height="120" viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="SOPAC Burundi">
+  <defs>
+    <linearGradient id="sopacBadge" x1="14" y1="10" x2="106" y2="110" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#0E8A7D"/>
+      <stop offset="1" stop-color="#0A1F2C"/>
+    </linearGradient>
+    <linearGradient id="sopacFill" x1="60" y1="34" x2="60" y2="92" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#7FE8D8"/>
+      <stop offset="1" stop-color="#0E8A7D"/>
+    </linearGradient>
+  </defs>
+  <!-- molecular hex badge -->
+  <path d="M60 6 L103 31 V79 L60 104 L17 79 V31 Z" fill="url(#sopacBadge)"/>
+  <path d="M60 6 L103 31 V79 L60 104 L17 79 V31 Z" fill="none" stroke="#F2B23E" stroke-opacity="0.35" stroke-width="1.5"/>
+  <!-- stylised tube forming an S -->
+  <path d="M74 34 H46 a5 5 0 0 0 0 10 c14 0 14 0 14 10 s0 10 -14 10 a5 5 0 0 0 0 10 H74"
+        fill="none" stroke="#F6FBFA" stroke-width="7" stroke-linecap="round"/>
+  <!-- liquid level inside tube base -->
+  <path d="M74 34 H46 a5 5 0 0 0 0 10 c14 0 14 0 14 10 s0 10 -14 10 a5 5 0 0 0 0 10 H74"
+        fill="none" stroke="url(#sopacFill)" stroke-width="3" stroke-linecap="round" stroke-dasharray="2 6" opacity="0.9"/>
+  <!-- vital droplet -->
+  <circle cx="84" cy="78" r="6" fill="#E63946"/>
+  <circle cx="84" cy="78" r="6" fill="none" stroke="#F6FBFA" stroke-width="1.5" opacity="0.5"/>
+  <!-- molecule nodes -->
+  <circle cx="36" cy="34" r="3" fill="#F2B23E"/>
+  <circle cx="36" cy="78" r="3" fill="#7FE8D8"/>
+</svg>
