@@ -53,7 +53,7 @@ Document de référence v1.0 — Identité, Brand Kit, Design System, SEO & Cont
 | 4 | **Innovation biomédicale** | Goutte « vitale » rouge + dégradé teal→navy | Sang / vitalité / précision | Réseaux sociaux |
 | 5 | **Monogramme SOPAC** | Lettres condensées en bloc industriel | Signature compacte | Tampon, packaging |
 
-**Logo retenu (système actuel)** — *fusion des concepts 1+2+4* : badge hexagonal moléculaire (dégradé teal→navy, liseré or), tube formant un « S », goutte vitale rouge, nœuds moléculaires or & menthe. Fichier : `assets/logo-mark.svg`. Lockup horizontal : mark + « SOPAC » (Clash Display) / « BURUNDI · CONSOMMABLES BIOMÉDICAUX » (IBM Plex Mono, lettré).
+**Logo retenu (système actuel)** — *fusion des concepts 1+2+4* : badge hexagonal moléculaire (dégradé teal→navy, liseré or), tube formant un « S », goutte vitale rouge, nœuds moléculaires or & menthe. Fichier : `assets/logo-mark.svg`. Lockup horizontal : mark + « SOPAC » (Montserrat 800) / « BURUNDI · CONSOMMABLES BIOMÉDICAUX » (IBM Plex Mono, lettré).
 
 ---
 
@@ -81,11 +81,11 @@ Document de référence v1.0 — Identité, Brand Kit, Design System, SEO & Cont
 
 | Usage | Police | Source | Graisses |
 |---|---|---|---|
-| **Titres / Display** | Clash Display | Fontshare | 500 / 600 / 700 |
-| **Corps / UI** | Satoshi | Fontshare | 400 / 500 / 700 |
+| **Titres / Display** | Montserrat | Google Fonts | 700 / 800 / 900 |
+| **Corps / UI** | Montserrat | Google Fonts | 400 / 500 / 600 |
 | **Données / Spécifications** | IBM Plex Mono | Google Fonts | 400 / 500 |
 
-Échelle typographique (rem) : 0.75 · 0.875 · 1 · 1.25 · 1.5 · 2 · 2.75 · 3.75 · 5. Interlignage titres 1.05, corps 1.6. Les chiffres-clés et tableaux de specs utilisent **IBM Plex Mono** pour l'effet « donnée de laboratoire ».
+**Montserrat** est la police officielle de la marque : géométrique, professionnelle et hautement lisible, elle porte aussi bien les grands titres (800/900) que le corps de texte (400/500). Échelle typographique (rem) : 0.75 · 0.875 · 1 · 1.25 · 1.5 · 2 · 2.75 · 3.75 · 5. Interlignage titres 1.06, corps 1.6, letter-spacing titres −0.02em. Les chiffres-clés et tableaux de specs conservent **IBM Plex Mono** pour l'effet « donnée de laboratoire ».
 
 ### Icônes
 Style **ligne 1.75 px, coins arrondis 2 px**, grille 24 px. Famille : Lucide. Tailles : 16 / 20 / 24 / 32. Couleur Teal sur clair, Mint sur foncé.
